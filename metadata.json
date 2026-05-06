@@ -1,0 +1,9 @@
+{
+  "name": "Civis",
+  "description": "Plataforma avançada de incentivos urbanos por meio de recompensas financeiras e operacionais verificadas por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
